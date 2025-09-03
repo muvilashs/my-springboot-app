@@ -31,6 +31,7 @@ public class EmployeeService {
         return response;
     }
 
+    //muvilash
     public EmployeeResponse getEmployeeById(Integer empId) {
         Employee emp = repository.findById(empId)
                 .orElseThrow(() -> new RuntimeException("Employee not found"));
